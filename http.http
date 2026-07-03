@@ -1,0 +1,23 @@
+GET /index.html HTTP/1.2
+Host: localhost:3000
+Accept: application/json
+Content-Type: text/plain
+Authorization: Basic username:password
+
+qweqweqweqwe
+
+
+200 HTTP/1.2
+Content-Type: application/json
+Cookie: 
+
+{
+    "qwewqe": "qweqwe"
+}
+
+状态码 协议
+响应头: 响应头值
+响应头: 响应头值
+响应头: 响应头值
+
+响应正文
